@@ -1,0 +1,28 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled objects
+*.o
+*.so
+*.a
+
+# Trajectory outputs
+*.txt
+!README.md
